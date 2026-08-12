@@ -57,10 +57,10 @@ Tabela principal: `clientes`
 
 ```
 crud-clientes/
-├── config.php
+├── banco.php
 ├── index.php
-├── cadastrar.php
-├── editar.php
+├── modal.php
+├── modal_view.php
 ├── excluir.php
 ├── banco.sql
 └── README.md
