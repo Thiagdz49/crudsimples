@@ -61,7 +61,6 @@ crud-clientes/
 ├── index.php
 ├── modal.php
 ├── modal_view.php
-├── excluir.php
 ├── banco.sql
 └── README.md
 ```
