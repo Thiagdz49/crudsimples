@@ -10,7 +10,7 @@ Este projeto é uma aplicação web simples que permite gerenciar o cadastro de 
 
 - **PHP**
 - **MySQL**
-- **HTML/CSS**
+- **HTML/CSS/JS**
 
 ## ⚙️ Funcionalidades
 
